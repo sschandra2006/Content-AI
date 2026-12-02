@@ -1,0 +1,37 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+storage/staged/*
+storage/published/*
+storage/content/*
+storage/music/*
+storage/accounts/*
+!storage/staged/.gitkeep
+!storage/published/.gitkeep
+!storage/content/.gitkeep
+!storage/music/.gitkeep
+!storage/accounts/.gitkeep
+
+# Channel-specific assets, images, videos, renders, configs, and scripts
+channels/
+
+# Secrets, OAuth tokens, and encrypted credentials
+.env
+client_secret*.json
+token*.json
+*credentials*.json
+*.session
+*.enc
+*.key
+*.pem

@@ -1,0 +1,1037 @@
+{
+  "app.py": [
+    "config",
+    "content_ai.accounts.manager",
+    "content_ai.accounts.models",
+    "content_ai.carousel.builder",
+    "content_ai.carousel.models",
+    "content_ai.creation.models",
+    "content_ai.creation.video_factory",
+    "content_ai.images.engine",
+    "content_ai.images.models",
+    "content_ai.publishing.scheduler",
+    "content_ai.review.gate",
+    "content_ai.review.models",
+    "content_ai.thumbnails.generator",
+    "content_ai.thumbnails.models",
+    "fastapi",
+    "fastapi.responses",
+    "pathlib",
+    "pydantic",
+    "typing"
+  ],
+  "channels/channel_1_roblox/scripts/build_broadcast_speaker_timeline.py": [
+    "asyncio",
+    "content_ai.audio.dsp",
+    "edge_tts",
+    "numpy",
+    "os",
+    "pathlib",
+    "scipy.signal",
+    "soundfile",
+    "sys"
+  ],
+  "channels/channel_1_roblox/scripts/enhance_dave_grandma_sound.py": [
+    "__future__",
+    "json",
+    "numpy",
+    "pathlib",
+    "scipy.signal",
+    "shutil",
+    "soundfile",
+    "subprocess",
+    "typing"
+  ],
+  "channels/channel_1_roblox/scripts/generate_from_template.py": [
+    "PIL",
+    "argparse",
+    "asyncio",
+    "channels.channel_1_roblox.scripts.build_broadcast_speaker_timeline",
+    "channels.channel_1_roblox.scripts.render_broadcast_speaker_reel",
+    "content_ai.audio.dsp",
+    "cv2",
+    "edge_tts",
+    "json",
+    "numpy",
+    "pathlib",
+    "pydantic",
+    "scipy.signal",
+    "shutil",
+    "soundfile",
+    "subprocess",
+    "sys",
+    "typing"
+  ],
+  "channels/channel_1_roblox/scripts/render_broadcast_speaker_reel.py": [
+    "PIL",
+    "asyncio",
+    "channels.channel_1_roblox.scripts.build_broadcast_speaker_timeline",
+    "cv2",
+    "numpy",
+    "os",
+    "pathlib",
+    "subprocess",
+    "sys"
+  ],
+  "channels/channel_2_chess/scripts/generate_chess_short.py": [
+    "PIL",
+    "asyncio",
+    "content_ai.audio.dsp",
+    "content_ai.creation.captions",
+    "content_ai.creation.meme_generator",
+    "content_ai.motion.spring_physics",
+    "cv2",
+    "edge_tts",
+    "math",
+    "numpy",
+    "pathlib",
+    "subprocess",
+    "sys"
+  ],
+  "cli.py": [
+    "config",
+    "content_ai.accounts.manager",
+    "content_ai.accounts.models",
+    "content_ai.carousel.builder",
+    "content_ai.carousel.models",
+    "content_ai.creation.models",
+    "content_ai.creation.router",
+    "content_ai.creation.video_factory",
+    "content_ai.images.engine",
+    "content_ai.images.models",
+    "content_ai.publishing.scheduler",
+    "content_ai.review.gate",
+    "content_ai.review.models",
+    "content_ai.thumbnails.generator",
+    "content_ai.thumbnails.models",
+    "json",
+    "pathlib",
+    "rich.console",
+    "rich.table",
+    "typer",
+    "typing",
+    "uvicorn"
+  ],
+  "config.py": [
+    "os",
+    "pathlib",
+    "pydantic_settings",
+    "typing"
+  ],
+  "content_ai/__init__.py": [
+    "config"
+  ],
+  "content_ai/accounts/__init__.py": [
+    "content_ai.accounts.health",
+    "content_ai.accounts.manager",
+    "content_ai.accounts.models",
+    "content_ai.accounts.store"
+  ],
+  "content_ai/accounts/crypto.py": [
+    "base64",
+    "config",
+    "cryptography.fernet",
+    "hashlib"
+  ],
+  "content_ai/accounts/health.py": [
+    "content_ai.accounts.models",
+    "logging",
+    "time",
+    "typing"
+  ],
+  "content_ai/accounts/manager.py": [
+    "content_ai.accounts.health",
+    "content_ai.accounts.models",
+    "content_ai.accounts.store",
+    "logging",
+    "time",
+    "typing",
+    "uuid"
+  ],
+  "content_ai/accounts/models.py": [
+    "enum",
+    "pydantic",
+    "time",
+    "typing"
+  ],
+  "content_ai/accounts/store.py": [
+    "config",
+    "content_ai.accounts.crypto",
+    "content_ai.accounts.models",
+    "json",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/audio/__init__.py": [
+    "content_ai.audio.alignment",
+    "content_ai.audio.dsp",
+    "content_ai.audio.timing"
+  ],
+  "content_ai/audio/alignment.py": [
+    "re",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/audio/dsp.py": [
+    "logging",
+    "pathlib",
+    "shutil",
+    "subprocess"
+  ],
+  "content_ai/audio/timing.py": [
+    "re"
+  ],
+  "content_ai/carousel/__init__.py": [
+    "content_ai.carousel.builder",
+    "content_ai.carousel.models",
+    "content_ai.carousel.renderer"
+  ],
+  "content_ai/carousel/builder.py": [
+    "PIL",
+    "config",
+    "content_ai.carousel.models",
+    "content_ai.carousel.renderer",
+    "logging",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/carousel/models.py": [
+    "enum",
+    "pydantic",
+    "typing"
+  ],
+  "content_ai/carousel/renderer.py": [
+    "PIL",
+    "content_ai.carousel.models",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/creation/__init__.py": [
+    "content_ai.creation.captions",
+    "content_ai.creation.ingestion",
+    "content_ai.creation.line_art",
+    "content_ai.creation.models",
+    "content_ai.creation.overlays",
+    "content_ai.creation.pills",
+    "content_ai.creation.reframer",
+    "content_ai.creation.router",
+    "content_ai.creation.safezone_creator",
+    "content_ai.creation.scrubber",
+    "content_ai.creation.shotcraft",
+    "content_ai.creation.taxonomy_grid",
+    "content_ai.creation.tweet_reel",
+    "content_ai.creation.video_factory"
+  ],
+  "content_ai/creation/anime_framed_template.py": [
+    "PIL",
+    "__future__",
+    "config",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/creation/captions.py": [
+    "content_ai.creation.models",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/creation/ingestion.py": [
+    "__future__",
+    "config",
+    "httpx",
+    "pathlib",
+    "re",
+    "shutil",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/creation/line_art.py": [
+    "PIL",
+    "__future__",
+    "math",
+    "numpy",
+    "typing"
+  ],
+  "content_ai/creation/meme_generator.py": [
+    "PIL",
+    "__future__",
+    "config",
+    "pathlib",
+    "re",
+    "shutil",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/creation/models.py": [
+    "enum",
+    "pydantic",
+    "typing"
+  ],
+  "content_ai/creation/overlays.py": [
+    "PIL",
+    "pathlib"
+  ],
+  "content_ai/creation/pills.py": [
+    "PIL",
+    "content_ai.creation.models",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/creation/reframer.py": [
+    "os",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/creation/router.py": [
+    "content_ai.creation.models",
+    "os",
+    "pathlib",
+    "re",
+    "typing"
+  ],
+  "content_ai/creation/safezone_creator.py": [
+    "content_ai.creation.captions",
+    "content_ai.creation.models",
+    "content_ai.creation.overlays",
+    "content_ai.creation.pills",
+    "content_ai.creation.scrubber",
+    "logging",
+    "os",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "tempfile",
+    "typing"
+  ],
+  "content_ai/creation/scrubber.py": [
+    "json",
+    "logging",
+    "pathlib",
+    "re",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/creation/shotcraft.py": [
+    "typing"
+  ],
+  "content_ai/creation/taxonomy_grid.py": [
+    "PIL",
+    "__future__",
+    "typing"
+  ],
+  "content_ai/creation/tweet_reel.py": [
+    "content_ai.creation.models",
+    "logging",
+    "pathlib",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/creation/video_factory.py": [
+    "content_ai.creation.models",
+    "content_ai.creation.safezone_creator",
+    "content_ai.creation.tweet_reel",
+    "content_ai.creative.collage_broll",
+    "content_ai.creative.onetake_cutter",
+    "content_ai.motion.film_stylist",
+    "logging",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/creative/__init__.py": [
+    "content_ai.creative.collage_broll",
+    "content_ai.creative.loop_synthesizer",
+    "content_ai.creative.onetake_cutter",
+    "content_ai.creative.quality_gate",
+    "content_ai.creative.retake_scrubber",
+    "content_ai.creative.timeline_export"
+  ],
+  "content_ai/creative/collage_broll.py": [
+    "logging",
+    "os",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/creative/loop_synthesizer.py": [
+    "__future__",
+    "dataclasses",
+    "re",
+    "typing"
+  ],
+  "content_ai/creative/onetake_cutter.py": [
+    "logging",
+    "os",
+    "pathlib",
+    "re",
+    "shutil",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/creative/quality_gate.py": [
+    "content_ai.intelligence.gauntlet",
+    "re",
+    "typing"
+  ],
+  "content_ai/creative/retake_scrubber.py": [
+    "__future__",
+    "dataclasses",
+    "difflib",
+    "re",
+    "typing"
+  ],
+  "content_ai/creative/timeline_export.py": [
+    "pathlib",
+    "typing",
+    "xml.dom.minidom",
+    "xml.etree.ElementTree"
+  ],
+  "content_ai/images/__init__.py": [
+    "content_ai.images.compositor",
+    "content_ai.images.engine",
+    "content_ai.images.models",
+    "content_ai.images.optical_director"
+  ],
+  "content_ai/images/compositor.py": [
+    "PIL",
+    "content_ai.images.models",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/images/engine.py": [
+    "config",
+    "content_ai.images.compositor",
+    "content_ai.images.models",
+    "content_ai.images.optical_director",
+    "content_ai.images.providers.dalle",
+    "content_ai.images.providers.public_ai",
+    "content_ai.images.providers.together_flux",
+    "logging",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/images/models.py": [
+    "enum",
+    "pydantic",
+    "typing"
+  ],
+  "content_ai/images/optical_director.py": [
+    "typing"
+  ],
+  "content_ai/images/providers/base.py": [
+    "abc",
+    "content_ai.images.models",
+    "typing"
+  ],
+  "content_ai/images/providers/dalle.py": [
+    "content_ai.images.models",
+    "content_ai.images.providers.base",
+    "httpx",
+    "io",
+    "logging",
+    "os",
+    "typing"
+  ],
+  "content_ai/images/providers/public_ai.py": [
+    "PIL",
+    "content_ai.images.models",
+    "content_ai.images.providers.base",
+    "httpx",
+    "io",
+    "logging",
+    "math",
+    "random",
+    "typing",
+    "urllib.parse"
+  ],
+  "content_ai/images/providers/together_flux.py": [
+    "content_ai.images.models",
+    "content_ai.images.providers.base",
+    "httpx",
+    "logging",
+    "os",
+    "typing"
+  ],
+  "content_ai/intelligence/__init__.py": [
+    "content_ai.intelligence.dm_funnel",
+    "content_ai.intelligence.effort_matrix",
+    "content_ai.intelligence.gauntlet",
+    "content_ai.intelligence.graphify",
+    "content_ai.intelligence.hook_scorer",
+    "content_ai.intelligence.narrative_director",
+    "content_ai.intelligence.safezone_linter"
+  ],
+  "content_ai/intelligence/dm_funnel.py": [
+    "__future__",
+    "dataclasses",
+    "re",
+    "typing"
+  ],
+  "content_ai/intelligence/effort_matrix.py": [
+    "typing"
+  ],
+  "content_ai/intelligence/gauntlet.py": [
+    "typing"
+  ],
+  "content_ai/intelligence/graphify.py": [
+    "__future__",
+    "ast",
+    "json",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/intelligence/hook_scorer.py": [
+    "__future__",
+    "re",
+    "typing"
+  ],
+  "content_ai/intelligence/narrative_director.py": [
+    "typing"
+  ],
+  "content_ai/intelligence/safezone_linter.py": [
+    "__future__",
+    "dataclasses",
+    "typing"
+  ],
+  "content_ai/motion/__init__.py": [
+    "content_ai.motion.ad_critic",
+    "content_ai.motion.ad_director",
+    "content_ai.motion.adapter",
+    "content_ai.motion.broll_cutaway",
+    "content_ai.motion.engine",
+    "content_ai.motion.film_stylist",
+    "content_ai.motion.footage_auditor",
+    "content_ai.motion.models",
+    "content_ai.motion.shotcraft",
+    "content_ai.motion.smart_reframer",
+    "content_ai.motion.sound_designer",
+    "content_ai.motion.spring_physics",
+    "content_ai.motion.templates"
+  ],
+  "content_ai/motion/ad_critic.py": [
+    "content_ai.intelligence.gauntlet",
+    "copy",
+    "typing"
+  ],
+  "content_ai/motion/ad_director.py": [
+    "content_ai.motion.models",
+    "typing"
+  ],
+  "content_ai/motion/adapter.py": [
+    "content_ai.creation.captions",
+    "content_ai.creation.models",
+    "content_ai.creation.pills",
+    "content_ai.motion.sound_designer",
+    "json",
+    "logging",
+    "os",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/motion/broll_cutaway.py": [
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/motion/engine.py": [
+    "content_ai.creative.collage_broll",
+    "content_ai.creative.onetake_cutter",
+    "content_ai.creative.timeline_export",
+    "content_ai.motion.ad_critic",
+    "content_ai.motion.ad_director",
+    "content_ai.motion.adapter",
+    "content_ai.motion.broll_cutaway",
+    "content_ai.motion.film_stylist",
+    "content_ai.motion.footage_auditor",
+    "content_ai.motion.models",
+    "content_ai.motion.shotcraft",
+    "content_ai.motion.smart_reframer",
+    "content_ai.motion.sound_designer",
+    "content_ai.motion.templates",
+    "logging",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/motion/film_stylist.py": [
+    "logging",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/motion/footage_auditor.py": [
+    "content_ai.motion.models",
+    "os",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/motion/models.py": [
+    "pydantic",
+    "typing"
+  ],
+  "content_ai/motion/shotcraft.py": [
+    "typing"
+  ],
+  "content_ai/motion/smart_reframer.py": [
+    "logging",
+    "os",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/motion/sound_designer.py": [
+    "config",
+    "logging",
+    "os",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/motion/spring_physics.py": [
+    "__future__",
+    "math",
+    "typing"
+  ],
+  "content_ai/motion/templates.py": [
+    "content_ai.motion.models",
+    "typing"
+  ],
+  "content_ai/publishing/__init__.py": [
+    "content_ai.publishing.base",
+    "content_ai.publishing.instagram",
+    "content_ai.publishing.postiz",
+    "content_ai.publishing.scheduler"
+  ],
+  "content_ai/publishing/base.py": [
+    "abc",
+    "content_ai.accounts.models",
+    "typing"
+  ],
+  "content_ai/publishing/instagram.py": [
+    "content_ai.accounts.models",
+    "content_ai.publishing.base",
+    "httpx",
+    "logging",
+    "pathlib",
+    "time",
+    "typing"
+  ],
+  "content_ai/publishing/postiz.py": [
+    "config",
+    "content_ai.accounts.models",
+    "content_ai.publishing.base",
+    "httpx",
+    "logging",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/publishing/scheduler.py": [
+    "config",
+    "content_ai.accounts.manager",
+    "content_ai.accounts.models",
+    "content_ai.publishing.instagram",
+    "content_ai.publishing.postiz",
+    "content_ai.publishing.youtube",
+    "content_ai.review.models",
+    "logging",
+    "typing"
+  ],
+  "content_ai/publishing/youtube.py": [
+    "content_ai.accounts.models",
+    "content_ai.publishing.base",
+    "google.auth.transport.requests",
+    "google.oauth2.credentials",
+    "googleapiclient.discovery",
+    "googleapiclient.http",
+    "http.server",
+    "httpx",
+    "json",
+    "logging",
+    "pathlib",
+    "typing",
+    "urllib.parse",
+    "webbrowser"
+  ],
+  "content_ai/review/__init__.py": [
+    "content_ai.review.gate",
+    "content_ai.review.models"
+  ],
+  "content_ai/review/gate.py": [
+    "content_ai.review.models",
+    "json",
+    "logging",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/review/models.py": [
+    "enum",
+    "pydantic",
+    "time",
+    "typing"
+  ],
+  "content_ai/sfx_engine/__init__.py": [
+    "content_ai.sfx_engine.action_detector",
+    "content_ai.sfx_engine.asset_manager",
+    "content_ai.sfx_engine.classifier",
+    "content_ai.sfx_engine.extractor",
+    "content_ai.sfx_engine.mixer",
+    "content_ai.sfx_engine.models",
+    "content_ai.sfx_engine.pipeline",
+    "content_ai.sfx_engine.qc",
+    "content_ai.sfx_engine.recommender",
+    "content_ai.sfx_engine.scene_understanding",
+    "content_ai.sfx_engine.timeline_sync",
+    "content_ai.sfx_engine.transition_engine"
+  ],
+  "content_ai/sfx_engine/_audio_io.py": [
+    "__future__",
+    "json",
+    "numpy",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "tempfile",
+    "typing",
+    "wave"
+  ],
+  "content_ai/sfx_engine/action_detector.py": [
+    "__future__",
+    "content_ai.sfx_engine.models",
+    "re",
+    "typing"
+  ],
+  "content_ai/sfx_engine/asset_manager.py": [
+    "__future__",
+    "collections",
+    "config",
+    "content_ai.sfx_engine._audio_io",
+    "content_ai.sfx_engine.models",
+    "json",
+    "numpy",
+    "pathlib",
+    "re",
+    "shutil",
+    "typing"
+  ],
+  "content_ai/sfx_engine/classifier.py": [
+    "__future__",
+    "config",
+    "content_ai.sfx_engine._audio_io",
+    "hashlib",
+    "json",
+    "numpy",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/sfx_engine/extractor.py": [
+    "__future__",
+    "content_ai.sfx_engine._audio_io",
+    "content_ai.sfx_engine.asset_manager",
+    "content_ai.sfx_engine.classifier",
+    "content_ai.sfx_engine.models",
+    "numpy",
+    "pathlib",
+    "re",
+    "typing"
+  ],
+  "content_ai/sfx_engine/mixer.py": [
+    "__future__",
+    "config",
+    "content_ai.sfx_engine._audio_io",
+    "content_ai.sfx_engine.models",
+    "numpy",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "tempfile",
+    "typing"
+  ],
+  "content_ai/sfx_engine/models.py": [
+    "__future__",
+    "enum",
+    "pydantic",
+    "typing"
+  ],
+  "content_ai/sfx_engine/pipeline.py": [
+    "__future__",
+    "asyncio",
+    "config",
+    "content_ai.sfx_engine._audio_io",
+    "content_ai.sfx_engine.action_detector",
+    "content_ai.sfx_engine.asset_manager",
+    "content_ai.sfx_engine.classifier",
+    "content_ai.sfx_engine.extractor",
+    "content_ai.sfx_engine.mixer",
+    "content_ai.sfx_engine.models",
+    "content_ai.sfx_engine.qc",
+    "content_ai.sfx_engine.recommender",
+    "content_ai.sfx_engine.scene_understanding",
+    "content_ai.sfx_engine.timeline_sync",
+    "content_ai.sfx_engine.transition_engine",
+    "json",
+    "numpy",
+    "pathlib",
+    "shutil",
+    "tempfile",
+    "typing"
+  ],
+  "content_ai/sfx_engine/qc.py": [
+    "__future__",
+    "content_ai.sfx_engine._audio_io",
+    "content_ai.sfx_engine.models",
+    "numpy",
+    "pathlib",
+    "re",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/sfx_engine/recommender.py": [
+    "__future__",
+    "content_ai.sfx_engine.asset_manager",
+    "content_ai.sfx_engine.models",
+    "typing"
+  ],
+  "content_ai/sfx_engine/scene_understanding.py": [
+    "__future__",
+    "content_ai.sfx_engine._audio_io",
+    "content_ai.sfx_engine.models",
+    "cv2",
+    "json",
+    "numpy",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/sfx_engine/timeline_sync.py": [
+    "__future__",
+    "content_ai.sfx_engine.asset_manager",
+    "content_ai.sfx_engine.models",
+    "json",
+    "pathlib",
+    "typing"
+  ],
+  "content_ai/sfx_engine/transition_engine.py": [
+    "__future__",
+    "config",
+    "content_ai.sfx_engine._audio_io",
+    "content_ai.sfx_engine.asset_manager",
+    "content_ai.sfx_engine.models",
+    "json",
+    "numpy",
+    "pathlib",
+    "shutil",
+    "typing"
+  ],
+  "content_ai/thumbnails/__init__.py": [
+    "content_ai.thumbnails.generator",
+    "content_ai.thumbnails.models"
+  ],
+  "content_ai/thumbnails/generator.py": [
+    "PIL",
+    "config",
+    "content_ai.thumbnails.models",
+    "logging",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "typing"
+  ],
+  "content_ai/thumbnails/models.py": [
+    "enum",
+    "pydantic",
+    "typing"
+  ],
+  "tests/conftest.py": [
+    "content_ai.accounts.manager",
+    "content_ai.accounts.store",
+    "content_ai.review.models",
+    "pathlib",
+    "pytest",
+    "shutil",
+    "subprocess",
+    "tempfile"
+  ],
+  "tests/test_accounts.py": [
+    "content_ai.accounts.crypto",
+    "content_ai.accounts.manager",
+    "content_ai.accounts.models",
+    "pytest"
+  ],
+  "tests/test_advanced_ecosystem_upgrades.py": [
+    "app",
+    "content_ai.creation.ingestion",
+    "content_ai.creation.line_art",
+    "content_ai.creative.retake_scrubber",
+    "content_ai.intelligence.hook_scorer",
+    "content_ai.motion.spring_physics",
+    "fastapi.testclient",
+    "pathlib",
+    "pytest"
+  ],
+  "tests/test_anime_framed_template.py": [
+    "PIL",
+    "content_ai.creation.anime_framed_template",
+    "cv2",
+    "numpy",
+    "pathlib",
+    "pytest"
+  ],
+  "tests/test_carousel_studio.py": [
+    "PIL",
+    "content_ai.carousel.builder",
+    "content_ai.carousel.models",
+    "content_ai.carousel.renderer",
+    "pathlib",
+    "pytest"
+  ],
+  "tests/test_channel1_template.py": [
+    "PIL",
+    "channels.channel_1_roblox.scripts.generate_from_template",
+    "numpy",
+    "pathlib",
+    "pytest"
+  ],
+  "tests/test_cli.py": [
+    "cli",
+    "typer.testing"
+  ],
+  "tests/test_collage_broll.py": [
+    "content_ai.creative.collage_broll",
+    "pathlib",
+    "pytest"
+  ],
+  "tests/test_creative_quality_gate.py": [
+    "content_ai.creative.quality_gate"
+  ],
+  "tests/test_extended_cli_and_api.py": [
+    "app",
+    "cli",
+    "fastapi.testclient",
+    "pathlib",
+    "pytest",
+    "typer.testing"
+  ],
+  "tests/test_film_stylist.py": [
+    "content_ai.motion.film_stylist",
+    "pathlib"
+  ],
+  "tests/test_graphify.py": [
+    "app",
+    "content_ai.intelligence.graphify",
+    "fastapi.testclient",
+    "pathlib",
+    "pytest"
+  ],
+  "tests/test_meme_generator.py": [
+    "PIL",
+    "app",
+    "content_ai.creation.meme_generator",
+    "fastapi.testclient",
+    "pathlib",
+    "pytest"
+  ],
+  "tests/test_motion_engine.py": [
+    "content_ai.motion.ad_critic",
+    "content_ai.motion.ad_director",
+    "content_ai.motion.broll_cutaway",
+    "content_ai.motion.engine",
+    "content_ai.motion.footage_auditor",
+    "content_ai.motion.templates",
+    "pathlib"
+  ],
+  "tests/test_onetake_cutter.py": [
+    "content_ai.creative.onetake_cutter",
+    "pathlib"
+  ],
+  "tests/test_publishing.py": [
+    "content_ai.accounts.manager",
+    "content_ai.accounts.models",
+    "content_ai.publishing.scheduler",
+    "content_ai.review.models",
+    "pytest",
+    "unittest.mock"
+  ],
+  "tests/test_publishing_live.py": [
+    "content_ai.accounts.manager",
+    "content_ai.accounts.models",
+    "content_ai.publishing.instagram",
+    "content_ai.publishing.scheduler",
+    "content_ai.publishing.youtube",
+    "content_ai.review.models",
+    "pathlib",
+    "pytest",
+    "unittest.mock"
+  ],
+  "tests/test_quality_gauntlet.py": [
+    "content_ai.intelligence.gauntlet"
+  ],
+  "tests/test_review_gate.py": [
+    "content_ai.review.gate",
+    "content_ai.review.models",
+    "pathlib",
+    "pytest"
+  ],
+  "tests/test_sfx_engine.py": [
+    "content_ai.sfx_engine",
+    "content_ai.sfx_engine._audio_io",
+    "fastapi.testclient",
+    "numpy",
+    "pathlib"
+  ],
+  "tests/test_smart_reframer.py": [
+    "content_ai.motion.smart_reframer",
+    "pathlib"
+  ],
+  "tests/test_social_image_engine.py": [
+    "PIL",
+    "content_ai.images.compositor",
+    "content_ai.images.engine",
+    "content_ai.images.models",
+    "content_ai.images.optical_director",
+    "content_ai.images.providers.public_ai",
+    "io",
+    "pathlib",
+    "pytest"
+  ],
+  "tests/test_sound_designer.py": [
+    "content_ai.motion.sound_designer",
+    "pathlib"
+  ],
+  "tests/test_thumbnail_generator.py": [
+    "PIL",
+    "content_ai.thumbnails.generator",
+    "content_ai.thumbnails.models",
+    "pathlib",
+    "pytest"
+  ],
+  "tests/test_timeline_export.py": [
+    "content_ai.creative.timeline_export",
+    "pathlib"
+  ],
+  "tests/test_video_creation.py": [
+    "PIL",
+    "content_ai.creation.captions",
+    "content_ai.creation.models",
+    "content_ai.creation.overlays",
+    "content_ai.creation.pills",
+    "content_ai.creation.router",
+    "content_ai.creation.shotcraft",
+    "content_ai.creation.video_factory",
+    "pathlib"
+  ],
+  "tests/test_viral_reels_innovations.py": [
+    "app",
+    "content_ai.creation.taxonomy_grid",
+    "content_ai.creative.loop_synthesizer",
+    "content_ai.intelligence.dm_funnel",
+    "content_ai.intelligence.safezone_linter",
+    "fastapi.testclient",
+    "pathlib",
+    "pytest"
+  ]
+}

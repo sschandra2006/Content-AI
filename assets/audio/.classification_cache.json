@@ -1,0 +1,1433 @@
+{
+  "849efbb513e52db90ffa": {
+    "category": "notifications",
+    "subcategory": "chime",
+    "mood": "positive",
+    "tags": [
+      "notifications",
+      "chime",
+      "positive",
+      "sfx",
+      "bell",
+      "ding"
+    ],
+    "recommended_volume": 0.5,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.1,
+      "centroid_hz": 3320.5,
+      "zcr": 0.0832,
+      "crest": 7.64,
+      "energy_slope": -0.258
+    }
+  },
+  "17e193737d883889e02d": {
+    "category": "objects",
+    "subcategory": "foley",
+    "mood": "neutral",
+    "tags": [
+      "objects",
+      "foley",
+      "neutral",
+      "sfx",
+      "camera",
+      "shutter"
+    ],
+    "recommended_volume": 0.55,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.05,
+      "centroid_hz": 1282.4,
+      "zcr": 0.0345,
+      "crest": 5.45,
+      "energy_slope": -0.487
+    }
+  },
+  "55c22df5f84fc8b48668": {
+    "category": "impacts",
+    "subcategory": "sub_boom",
+    "mood": "dramatic",
+    "tags": [
+      "impacts",
+      "sub_boom",
+      "dramatic",
+      "sfx",
+      "cinematic",
+      "boom"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 2.9,
+      "centroid_hz": 2673.1,
+      "zcr": 0.0775,
+      "crest": 5.69,
+      "energy_slope": -0.538
+    }
+  },
+  "70a9be76141e3332625e": {
+    "category": "suspense",
+    "subcategory": "riser",
+    "mood": "suspense",
+    "tags": [
+      "suspense",
+      "riser",
+      "sfx",
+      "cinematic",
+      "rise"
+    ],
+    "recommended_volume": 0.45,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.8,
+      "centroid_hz": 14514.9,
+      "zcr": 0.5919,
+      "crest": 17.4,
+      "energy_slope": 0.238
+    }
+  },
+  "bd2bcaa5f20640e99446": {
+    "category": "transitions",
+    "subcategory": "whoosh",
+    "mood": "energetic",
+    "tags": [
+      "transitions",
+      "whoosh",
+      "energetic",
+      "sfx",
+      "glitch"
+    ],
+    "recommended_volume": 0.45,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.65,
+      "centroid_hz": 6440.8,
+      "zcr": 0.1668,
+      "crest": 14.24,
+      "energy_slope": -0.192
+    }
+  },
+  "b78c489f05dfa9213b9b": {
+    "category": "impacts",
+    "subcategory": "hit",
+    "mood": "dramatic",
+    "tags": [
+      "impacts",
+      "hit",
+      "dramatic",
+      "sfx",
+      "impact"
+    ],
+    "recommended_volume": 0.65,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.3,
+      "centroid_hz": 1027.5,
+      "zcr": 0.0346,
+      "crest": 2.77,
+      "energy_slope": -0.103
+    }
+  },
+  "edf23e3ee8d5fe7743d0": {
+    "category": "cartoon",
+    "subcategory": "comedy",
+    "mood": "comedic",
+    "tags": [
+      "cartoon",
+      "comedy",
+      "comedic",
+      "sfx",
+      "pop",
+      "mouse"
+    ],
+    "recommended_volume": 0.6,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.4,
+      "centroid_hz": 1227.9,
+      "zcr": 0.046,
+      "crest": 5.5,
+      "energy_slope": -0.894
+    }
+  },
+  "62289f8db3391291acbb": {
+    "category": "impacts",
+    "subcategory": "hit",
+    "mood": "dramatic",
+    "tags": [
+      "impacts",
+      "hit",
+      "dramatic",
+      "sfx",
+      "punch"
+    ],
+    "recommended_volume": 0.65,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.7,
+      "centroid_hz": 4046.1,
+      "zcr": 0.0866,
+      "crest": 6.6,
+      "energy_slope": -0.827
+    }
+  },
+  "ac83ff77cd960c431309": {
+    "category": "cartoon",
+    "subcategory": "comedy",
+    "mood": "comedic",
+    "tags": [
+      "cartoon",
+      "comedy",
+      "comedic",
+      "sfx",
+      "record",
+      "scratch"
+    ],
+    "recommended_volume": 0.6,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.6,
+      "centroid_hz": 8147.6,
+      "zcr": 0.2601,
+      "crest": 6.39,
+      "energy_slope": -0.004
+    }
+  },
+  "b20b2dc4ba8cfbfbcb7c": {
+    "category": "cartoon",
+    "subcategory": "impact",
+    "mood": "comedic",
+    "tags": [
+      "cartoon",
+      "impact",
+      "comedic",
+      "sfx",
+      "rewind"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.85,
+      "centroid_hz": 4022.0,
+      "zcr": 0.1121,
+      "crest": 6.84,
+      "energy_slope": 0.13
+    }
+  },
+  "a9261c720617039622ed": {
+    "category": "impacts",
+    "subcategory": "sub_boom",
+    "mood": "dramatic",
+    "tags": [
+      "impacts",
+      "sub_boom",
+      "dramatic",
+      "sfx",
+      "sub",
+      "drop"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.1,
+      "centroid_hz": 2761.3,
+      "zcr": 0.016,
+      "crest": 6.86,
+      "energy_slope": -0.919
+    }
+  },
+  "b4127936f1bb208460fc": {
+    "category": "transitions",
+    "subcategory": "whoosh",
+    "mood": "energetic",
+    "tags": [
+      "transitions",
+      "whoosh",
+      "energetic",
+      "air"
+    ],
+    "recommended_volume": 0.45,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.5,
+      "centroid_hz": 1301.6,
+      "zcr": 0.0466,
+      "crest": 4.32,
+      "energy_slope": 0.336
+    }
+  },
+  "8c8524a0c80c5f3a99ab": {
+    "category": "transitions",
+    "subcategory": "whoosh",
+    "mood": "energetic",
+    "tags": [
+      "transitions",
+      "whoosh",
+      "energetic",
+      "cinematic"
+    ],
+    "recommended_volume": 0.45,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.6,
+      "centroid_hz": 1176.9,
+      "zcr": 0.0442,
+      "crest": 3.86,
+      "energy_slope": -0.56
+    }
+  },
+  "56af389633256e6ab414": {
+    "category": "transitions",
+    "subcategory": "whoosh",
+    "mood": "energetic",
+    "tags": [
+      "transitions",
+      "whoosh",
+      "energetic",
+      "fast"
+    ],
+    "recommended_volume": 0.45,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.5,
+      "centroid_hz": 947.3,
+      "zcr": 0.1263,
+      "crest": 5.23,
+      "energy_slope": -0.838
+    }
+  },
+  "c7b302bc905321502495": {
+    "category": "transitions",
+    "subcategory": "whoosh",
+    "mood": "energetic",
+    "tags": [
+      "transitions",
+      "whoosh",
+      "energetic",
+      "fast"
+    ],
+    "recommended_volume": 0.45,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.6,
+      "centroid_hz": 625.3,
+      "zcr": 0.0682,
+      "crest": 4.9,
+      "energy_slope": -0.884
+    }
+  },
+  "b81b6fcd9890908fe8a1": {
+    "category": "transitions",
+    "subcategory": "whoosh",
+    "mood": "energetic",
+    "tags": [
+      "transitions",
+      "whoosh",
+      "energetic",
+      "heavy"
+    ],
+    "recommended_volume": 0.45,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.7,
+      "centroid_hz": 2815.5,
+      "zcr": 0.1043,
+      "crest": 4.28,
+      "energy_slope": 0.171
+    }
+  },
+  "0761e353e0c18ed2fd18": {
+    "category": "transitions",
+    "subcategory": "whoosh",
+    "mood": "energetic",
+    "tags": [
+      "transitions",
+      "whoosh",
+      "energetic",
+      "riser"
+    ],
+    "recommended_volume": 0.45,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.4,
+      "centroid_hz": 2813.7,
+      "zcr": 0.0905,
+      "crest": 4.4,
+      "energy_slope": -0.037
+    }
+  },
+  "f25c39785418dbf0820e": {
+    "category": "transitions",
+    "subcategory": "whoosh",
+    "mood": "energetic",
+    "tags": [
+      "transitions",
+      "whoosh",
+      "energetic",
+      "swoosh"
+    ],
+    "recommended_volume": 0.45,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.6,
+      "centroid_hz": 352.7,
+      "zcr": 0.0202,
+      "crest": 4.37,
+      "energy_slope": -0.787
+    }
+  },
+  "4ff65a538956b5afef74": {
+    "category": "transitions",
+    "subcategory": "whoosh",
+    "mood": "energetic",
+    "tags": [
+      "transitions",
+      "whoosh",
+      "energetic",
+      "sfx"
+    ],
+    "recommended_volume": 0.45,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.2,
+      "centroid_hz": 1239.4,
+      "zcr": 0.2055,
+      "crest": 9.51,
+      "energy_slope": -0.735
+    }
+  },
+  "b9c67d91fe97d5c66149": {
+    "category": "suspense",
+    "subcategory": "riser",
+    "mood": "suspense",
+    "tags": [
+      "suspense",
+      "riser",
+      "sfx"
+    ],
+    "recommended_volume": 0.45,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.2,
+      "centroid_hz": 3035.8,
+      "zcr": 0.1958,
+      "crest": 7.21,
+      "energy_slope": 0.947
+    }
+  },
+  "3566da044d4236976b8f": {
+    "category": "objects",
+    "subcategory": "foley",
+    "mood": "neutral",
+    "tags": [
+      "objects",
+      "foley",
+      "neutral",
+      "sfx"
+    ],
+    "recommended_volume": 0.55,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.2,
+      "centroid_hz": 927.1,
+      "zcr": 0.0829,
+      "crest": 8.1,
+      "energy_slope": -0.37
+    }
+  },
+  "c6ea57215a7d0f91a237": {
+    "category": "impacts",
+    "subcategory": "sub_hit",
+    "mood": "dramatic",
+    "tags": [
+      "impacts",
+      "sub_hit",
+      "dramatic",
+      "sfx"
+    ],
+    "recommended_volume": 0.65,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.0,
+      "centroid_hz": 591.0,
+      "zcr": 0.1204,
+      "crest": 6.32,
+      "energy_slope": -0.1
+    }
+  },
+  "9d1260ce718b910b3d52": {
+    "category": "impacts",
+    "subcategory": "sub_hit",
+    "mood": "dramatic",
+    "tags": [
+      "impacts",
+      "sub_hit",
+      "dramatic",
+      "sfx"
+    ],
+    "recommended_volume": 0.65,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.3,
+      "centroid_hz": 377.5,
+      "zcr": 0.0347,
+      "crest": 6.43,
+      "energy_slope": -0.441
+    }
+  },
+  "b20fa8cfb128aa8547c0": {
+    "category": "objects",
+    "subcategory": "foley",
+    "mood": "neutral",
+    "tags": [
+      "objects",
+      "foley",
+      "neutral",
+      "sfx"
+    ],
+    "recommended_volume": 0.55,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.0,
+      "centroid_hz": 1299.5,
+      "zcr": 0.0454,
+      "crest": 6.1,
+      "energy_slope": -1.0
+    }
+  },
+  "072d44120b2af4539cd8": {
+    "category": "objects",
+    "subcategory": "foley",
+    "mood": "neutral",
+    "tags": [
+      "objects",
+      "foley",
+      "neutral",
+      "sfx"
+    ],
+    "recommended_volume": 0.55,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.0,
+      "centroid_hz": 1210.6,
+      "zcr": 0.0621,
+      "crest": 4.99,
+      "energy_slope": -0.965
+    }
+  },
+  "17f2ec59727eb75fdd7c": {
+    "category": "cartoon",
+    "subcategory": "impact",
+    "mood": "comedic",
+    "tags": [
+      "cartoon",
+      "impact",
+      "comedic",
+      "smooth",
+      "sax",
+      "comedy",
+      "groove"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 3.86,
+      "centroid_hz": 3987.9,
+      "zcr": 0.0815,
+      "crest": 6.32,
+      "energy_slope": -0.122
+    }
+  },
+  "fb5598f23301cdce99f2": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "fahh",
+      "comic",
+      "shout"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.8,
+      "centroid_hz": 3080.9,
+      "zcr": 0.0729,
+      "crest": 6.38,
+      "energy_slope": -0.9
+    }
+  },
+  "27fa6f3e144cd7a84d46": {
+    "category": "impacts",
+    "subcategory": "sub_boom",
+    "mood": "dramatic",
+    "tags": [
+      "impacts",
+      "sub_boom",
+      "dramatic",
+      "cinematic",
+      "bass",
+      "boom"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.285,
+      "centroid_hz": 974.9,
+      "zcr": 0.0098,
+      "crest": 2.67,
+      "energy_slope": -0.253
+    }
+  },
+  "b3c7150aa8a60f0beca7": {
+    "category": "digital",
+    "subcategory": "ui",
+    "mood": "comedic",
+    "tags": [
+      "digital",
+      "ui",
+      "comedic",
+      "quirky",
+      "synth",
+      "pluck"
+    ],
+    "recommended_volume": 0.52,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.25,
+      "centroid_hz": 522.8,
+      "zcr": 0.0042,
+      "crest": 3.64,
+      "energy_slope": -0.947
+    }
+  },
+  "aa8b6a9c32bfc72f8cee": {
+    "category": "impacts",
+    "subcategory": "hit",
+    "mood": "dramatic",
+    "tags": [
+      "impacts",
+      "hit",
+      "dramatic",
+      "cartoon",
+      "slap",
+      "impact"
+    ],
+    "recommended_volume": 0.65,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.67,
+      "centroid_hz": 2917.9,
+      "zcr": 0.0456,
+      "crest": 3.03,
+      "energy_slope": -0.994
+    }
+  },
+  "b82659ad87a0b4eb54e1": {
+    "category": "cartoon",
+    "subcategory": "comedy",
+    "mood": "comedic",
+    "tags": [
+      "cartoon",
+      "comedy",
+      "comedic",
+      "squeaky",
+      "panic",
+      "scream"
+    ],
+    "recommended_volume": 0.6,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.02,
+      "centroid_hz": 2394.3,
+      "zcr": 0.0501,
+      "crest": 4.2,
+      "energy_slope": -0.069
+    }
+  },
+  "43dee8fbb71b85b47aed": {
+    "category": "reveal",
+    "subcategory": "fanfare",
+    "mood": "epic",
+    "tags": [
+      "reveal",
+      "fanfare",
+      "epic",
+      "royal",
+      "orchestral"
+    ],
+    "recommended_volume": 0.58,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 4.16,
+      "centroid_hz": 2342.8,
+      "zcr": 0.0371,
+      "crest": 4.81,
+      "energy_slope": -0.068
+    }
+  },
+  "889f3b3ab46d068b2d71": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "sparkly",
+      "anime",
+      "wow"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 2.47,
+      "centroid_hz": 2181.5,
+      "zcr": 0.0582,
+      "crest": 5.64,
+      "energy_slope": -0.796
+    }
+  },
+  "1f451dbcc1c02a29612b": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "cheeky",
+      "chalo",
+      "bye"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.03,
+      "centroid_hz": 1878.1,
+      "zcr": 0.0523,
+      "crest": 3.3,
+      "energy_slope": -0.264
+    }
+  },
+  "497144761e2864300e7e": {
+    "category": "cartoon",
+    "subcategory": "comedy",
+    "mood": "comedic",
+    "tags": [
+      "cartoon",
+      "comedy",
+      "comedic",
+      "crisp",
+      "bubble",
+      "pop"
+    ],
+    "recommended_volume": 0.6,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.26,
+      "centroid_hz": 1510.3,
+      "zcr": 0.0282,
+      "crest": 3.88,
+      "energy_slope": -0.684
+    }
+  },
+  "e7face41685231c1f0a5": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 3.833,
+      "centroid_hz": 4009.0,
+      "zcr": 0.0809,
+      "crest": 6.3,
+      "energy_slope": -0.123
+    }
+  },
+  "c86b472e17081dc2ec35": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.735,
+      "centroid_hz": 3094.2,
+      "zcr": 0.0676,
+      "crest": 6.27,
+      "energy_slope": -0.907
+    }
+  },
+  "e3cfab3dde326e237bbd": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.23,
+      "centroid_hz": 914.1,
+      "zcr": 0.0103,
+      "crest": 2.69,
+      "energy_slope": -0.264
+    }
+  },
+  "615607e4adf91eb5268e": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.216,
+      "centroid_hz": 546.3,
+      "zcr": 0.0042,
+      "crest": 3.6,
+      "energy_slope": -0.955
+    }
+  },
+  "d072d4fd9115ce123050": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.51,
+      "centroid_hz": 2801.9,
+      "zcr": 0.04,
+      "crest": 3.02,
+      "energy_slope": -0.969
+    }
+  },
+  "ee97a0c52f1e8fc93b19": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.986,
+      "centroid_hz": 2387.0,
+      "zcr": 0.0517,
+      "crest": 4.13,
+      "energy_slope": -0.184
+    }
+  },
+  "86e592676d48d258a0a2": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 4.135,
+      "centroid_hz": 2343.8,
+      "zcr": 0.0373,
+      "crest": 4.8,
+      "energy_slope": -0.079
+    }
+  },
+  "68bd7bc755c6aa9260de": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 2.361,
+      "centroid_hz": 2166.4,
+      "zcr": 0.0592,
+      "crest": 5.52,
+      "energy_slope": -0.787
+    }
+  },
+  "4d7e1e6fbc09934904a3": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.144,
+      "centroid_hz": 1985.3,
+      "zcr": 0.0527,
+      "crest": 3.48,
+      "energy_slope": -0.078
+    }
+  },
+  "57e4fc3e16ab59692ab1": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.208,
+      "centroid_hz": 1490.9,
+      "zcr": 0.031,
+      "crest": 3.47,
+      "energy_slope": -0.497
+    }
+  },
+  "e857f91e00f18964db06": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 3.833,
+      "centroid_hz": 4009.0,
+      "zcr": 0.0809,
+      "crest": 6.3,
+      "energy_slope": -0.123
+    }
+  },
+  "dbb858304d5dff510ea2": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.735,
+      "centroid_hz": 3094.2,
+      "zcr": 0.0676,
+      "crest": 6.27,
+      "energy_slope": -0.907
+    }
+  },
+  "4a08665288dc7a8058a0": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.23,
+      "centroid_hz": 914.1,
+      "zcr": 0.0103,
+      "crest": 2.69,
+      "energy_slope": -0.264
+    }
+  },
+  "10f4840be557021c002c": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.216,
+      "centroid_hz": 546.3,
+      "zcr": 0.0042,
+      "crest": 3.6,
+      "energy_slope": -0.955
+    }
+  },
+  "d899eb8c366995ccf365": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.51,
+      "centroid_hz": 2801.9,
+      "zcr": 0.04,
+      "crest": 3.02,
+      "energy_slope": -0.969
+    }
+  },
+  "1e31e0afae0e7c579b32": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.986,
+      "centroid_hz": 2387.0,
+      "zcr": 0.0517,
+      "crest": 4.13,
+      "energy_slope": -0.184
+    }
+  },
+  "a34ab0c29b584b208a25": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 4.135,
+      "centroid_hz": 2343.8,
+      "zcr": 0.0373,
+      "crest": 4.8,
+      "energy_slope": -0.079
+    }
+  },
+  "5d2dcb1ae33c5e8d99a2": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 2.361,
+      "centroid_hz": 2166.4,
+      "zcr": 0.0592,
+      "crest": 5.52,
+      "energy_slope": -0.787
+    }
+  },
+  "87ae1c0bb6ba42c9e3fc": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.144,
+      "centroid_hz": 1985.3,
+      "zcr": 0.0527,
+      "crest": 3.48,
+      "energy_slope": -0.078
+    }
+  },
+  "6350481ce63865b98962": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.208,
+      "centroid_hz": 1490.9,
+      "zcr": 0.031,
+      "crest": 3.47,
+      "energy_slope": -0.497
+    }
+  },
+  "78292bf5a613e5580e23": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 3.833,
+      "centroid_hz": 4009.0,
+      "zcr": 0.0809,
+      "crest": 6.3,
+      "energy_slope": -0.123
+    }
+  },
+  "fd5c2adb6fa311b4b46f": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.735,
+      "centroid_hz": 3094.2,
+      "zcr": 0.0676,
+      "crest": 6.27,
+      "energy_slope": -0.907
+    }
+  },
+  "d53b458adaa361c81312": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.23,
+      "centroid_hz": 914.1,
+      "zcr": 0.0103,
+      "crest": 2.69,
+      "energy_slope": -0.264
+    }
+  },
+  "2db7c2eaa07dc986db51": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.216,
+      "centroid_hz": 546.3,
+      "zcr": 0.0042,
+      "crest": 3.6,
+      "energy_slope": -0.955
+    }
+  },
+  "c02d4810d7af96a8c20a": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.51,
+      "centroid_hz": 2801.9,
+      "zcr": 0.04,
+      "crest": 3.02,
+      "energy_slope": -0.969
+    }
+  },
+  "8911945caf1c48852446": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.986,
+      "centroid_hz": 2387.0,
+      "zcr": 0.0517,
+      "crest": 4.13,
+      "energy_slope": -0.184
+    }
+  },
+  "79642c08d7848d2f9d2f": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 4.135,
+      "centroid_hz": 2343.8,
+      "zcr": 0.0373,
+      "crest": 4.8,
+      "energy_slope": -0.079
+    }
+  },
+  "ae5b6f7d2a3b329f2f84": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 2.361,
+      "centroid_hz": 2166.4,
+      "zcr": 0.0592,
+      "crest": 5.52,
+      "energy_slope": -0.787
+    }
+  },
+  "acd8823083912b0f84a3": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 1.144,
+      "centroid_hz": 1985.3,
+      "zcr": 0.0527,
+      "crest": 3.48,
+      "energy_slope": -0.078
+    }
+  },
+  "824714cf59c1d7381917": {
+    "category": "funny",
+    "subcategory": "reaction",
+    "mood": "comedic",
+    "tags": [
+      "funny",
+      "reaction",
+      "comedic",
+      "pack",
+      "sfx"
+    ],
+    "recommended_volume": 0.62,
+    "fade_in": 0.02,
+    "fade_out": 0.12,
+    "features": {
+      "duration": 0.208,
+      "centroid_hz": 1490.9,
+      "zcr": 0.031,
+      "crest": 3.47,
+      "energy_slope": -0.497
+    }
+  }
+}
